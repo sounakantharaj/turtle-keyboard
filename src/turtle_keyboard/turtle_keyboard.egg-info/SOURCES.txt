@@ -1,0 +1,16 @@
+package.xml
+setup.cfg
+setup.py
+resource/turtle_keyboard
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py
+turtle_keyboard/__init__.py
+turtle_keyboard/keyboard_control.py
+turtle_keyboard.egg-info/PKG-INFO
+turtle_keyboard.egg-info/SOURCES.txt
+turtle_keyboard.egg-info/dependency_links.txt
+turtle_keyboard.egg-info/entry_points.txt
+turtle_keyboard.egg-info/requires.txt
+turtle_keyboard.egg-info/top_level.txt
+turtle_keyboard.egg-info/zip-safe
